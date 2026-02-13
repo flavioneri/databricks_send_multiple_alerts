@@ -1,0 +1,10 @@
+{
+  "catalog": "main",
+  "schema": "monitoramento",
+  "warehouse_id": "<SQL_WAREHOUSE_ID>",
+  "alerts_parent_path": "/Shared/Alerts/Ocorrencias",
+  "timezone_id": "America/Sao_Paulo",
+  "quartz_cron": "0 0/5 * * * ?",
+  "retrigger_seconds": 3600,
+  "pending_status_value": false
+}
